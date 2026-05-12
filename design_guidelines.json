@@ -1,0 +1,112 @@
+{
+  "theme_and_archetype": {
+    "mode": "dark",
+    "archetype": "5 (Jewel & Luxury)",
+    "mood": "Sensual, elegant, sophisticated, premium adult. Layered darkness over flat black.",
+    "rationale": "The platform focuses on exclusive adult encounters and content. A dark theme with ruby red and champagne gold evokes a sense of intimacy, premium service, and luxury without leaning into 'cheap' aesthetics."
+  },
+  "colors": {
+    "background": {
+      "default": "#0A0A0A",
+      "surface": "#141414",
+      "elevated": "#1C1C1E",
+      "overlay": "rgba(0, 0, 0, 0.6)"
+    },
+    "brand": {
+      "primary": "#8B0000",
+      "primary_hover": "#A50000",
+      "premium_gold": "#D4AF37",
+      "premium_gold_hover": "#F1C40F"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.05)",
+      "focus": "#8B0000",
+      "glass": "rgba(255, 255, 255, 0.1)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Playfair Display",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "scales": {
+      "h1": "text-4xl sm:text-5xl tracking-tight",
+      "h2": "text-2xl sm:text-3xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm uppercase tracking-[0.2em]"
+    }
+  },
+  "surfaces": {
+    "glassmorphism": {
+      "usage": "Sticky headers, Locked premium content overlays, Bottom navigation",
+      "classes": "bg-black/60 backdrop-blur-xl border-t border-white/10"
+    },
+    "cards": {
+      "usage": "Creator profiles, Discovery feed, Encounters list",
+      "classes": "bg-[#141414] border border-white/5 rounded-2xl overflow-hidden shadow-lg"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_philosophy": "Generous spacing. Use p-6, p-8, p-12. Containers must have internal padding to avoid text collision.",
+    "grids": "Mobile-first. Use 2-column masonry or strict square bento for creator feeds. Use 'Control Room' grid style for the creator wallet/earnings dashboard."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#8B0000] text-white rounded-full px-8 py-4 font-semibold hover:bg-[#A50000] transition-colors",
+      "premium": "bg-gradient-to-r from-[#D4AF37] to-[#B8860B] text-black rounded-full px-8 py-4 font-semibold shadow-md",
+      "outline": "border border-white/20 text-white rounded-full px-8 py-4 hover:bg-white/5"
+    },
+    "inputs": {
+      "default": "bg-[#1C1C1E] border border-white/10 rounded-xl px-4 py-3 text-white focus:border-[#8B0000] focus:ring-1 focus:ring-[#8B0000]"
+    },
+    "bottom_nav": {
+      "style": "Glassmorphism, fixed at bottom. Icons with minimal text. Active tab highlighted in #8B0000."
+    },
+    "badges": {
+      "verified": "bg-[#D4AF37]/20 text-[#D4AF37] border border-[#D4AF37]/30 rounded-full px-3 py-1 text-xs uppercase tracking-wider"
+    }
+  },
+  "interactions": {
+    "animations": "Subtle and sensual. Slow fade-ins. Soft scaling on press/hover (scale-95). Avoid fast, jerky movements.",
+    "transitions": "transition-all duration-300 ease-in-out"
+  },
+  "media": {
+    "rules": "Never use placeholder images. Images should maintain an 80vh max height on mobile.",
+    "image_urls": {
+      "onboarding_background": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/dad5e613-3144-4a6e-8c28-de64b0cf2931/images/bb0beecb693c9cfec9783963e8021c2aafe95a410c6688727e3040fa3ea1cac2.png",
+        "description": "Dark sensual silk background for onboarding and login screens"
+      },
+      "premium_locked_overlay": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/dad5e613-3144-4a6e-8c28-de64b0cf2931/images/cce141400f7f92290473b885ba1cceb86e4c606015f15cfe152e470d88647dc6.png",
+        "description": "Abstract glassmorphism blurred background to use behind locked premium content"
+      },
+      "creator_portraits": [
+        {
+          "url": "https://images.unsplash.com/photo-1746973486619-11183ddb1620?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwyfHxlbGVnYW50JTIwd29tYW4lMjBwb3J0cmFpdCUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3ODMyNzYxNHww&ixlib=rb-4.1.0&q=85",
+          "description": "Elegant woman portrait for creator profile example 1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1746973506116-7a11e7de61ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwd29tYW4lMjBwb3J0cmFpdCUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3ODMyNzYxNHww&ixlib=rb-4.1.0&q=85",
+          "description": "Elegant woman portrait for creator profile example 2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1683965831422-84e27e984084?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwNjAzMzV8MHwxfHNlYXJjaHwyfHxoYW5kc29tZSUyMG1hbiUyMHBvcnRyYWl0JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc4MzI3NjE0fDA&ixlib=rb-4.1.0&q=85",
+          "description": "Handsome man portrait for creator profile example 1"
+        }
+      ]
+    }
+  },
+  "testing": {
+    "requirements": "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing.",
+    "convention": "kebab-case, role-based (e.g., data-testid='creator-subscribe-button', data-testid='login-submit-button')"
+  },
+  "instructions_to_main_agent": "Use this JSON strictly to style the React Native Expo app (.js files). Since standard HTML/Tailwind classes are provided as a conceptual model, translate them to NativeWind classes or StyleSheet objects matching React Native architecture. Maintain the sensual, dark, luxurious aesthetic using the specified Midnight Onyx base and Deep Ruby/Champagne Gold highlights. Apply glassmorphism strategically using expo-blur or similar native packages. All interactive elements must include 'data-testid' for QA. Avoid purple/teal completely."
+}
